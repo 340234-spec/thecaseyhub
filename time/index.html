@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Date Shower</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+        .date-container {
+            background-color: #ffffff;
+            padding: 40px 60px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            font-size: 24px;
+        }
+        #current-datetime {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #007BFF;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="date-container">
+        <h1>Current Date and Time</h1>
+        <p id="current-datetime"></p>
+    </div>
+
+    <script>
+        function updateDateTime() {
+            // Create a new Date object to get the current date and time
+            const now = new Date();
+            
+            // Format the date and time for a human-readable string
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: 'numeric',
+                minute: 'numeric',
+                second: 'numeric',
+                hour12: true
+            };
+            const formattedDateTime = now.toLocaleString('en-US', options);
+            
+            // Update the HTML element with the formatted date and time
+            document.getElementById('current-datetime').textContent = formattedDateTime;
+        }
+        
+        // Call the function once to set the initial date and time
+        updateDateTime();
+        
+        // Call the function every second (1000 milliseconds) to keep it updated
+        setInterval(updateDateTime, 1000);
+    </script>
+
+</body>
+</html>

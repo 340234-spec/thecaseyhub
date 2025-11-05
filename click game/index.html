@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clicker Game</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <h1>Clicker Game</h1>
+  <div id="game">
+    <input type="text" id="txt" disabled>
+    <button id="btn" onclick="clickButton()">Click me</button>
+
+    <div id="shop">
+      <h2>Upgrades</h2>
+      <button onclick="buyUpgrade()">Upgrade Click (+1) - Cost: <span id="upgradeCost">10</span></button>
+      <button onclick="buyAutoClicker()">Auto Clicker - Cost: <span id="autoClickerCost">50</span></button>
+      <button onclick="buyDoubleClick()">Double Click Power - Cost: <span id="doubleClickCost">100</span></button>
+      <button onclick="buyCritClick()">Critical Clicks (10%) - Cost: <span id="critClickCost">250</span></button>
+      <button onclick="buyGoldenClick()">Golden Clicks (+10) - Cost: <span id="goldenClickCost">500</span></button>
+      <button onclick="buyFrenzy()">Frenzy Mode (10s) - Cost: <span id="frenzyCost">1000</span></button>
+    </div>
+  </div>
+</body>
+</html>
